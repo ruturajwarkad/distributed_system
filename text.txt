@@ -1,0 +1,45 @@
+@ruturajwarkad ➜ /workspaces/distributed_system (main) $ /home/codespace/.python/current/bin/python /workspaces/distributed_system/server.py
+===================================
+Server Started
+Waiting for Clients...
+===================================
+Connected: ('127.0.0.1', 59182)
+Connected: ('127.0.0.1', 58108)
+Connected: ('127.0.0.1', 58112)
+Client: Hi1
+Enter Reply: Hello1
+Client: Hi2
+Enter Reply: Hello2
+Client: Hi3
+Enter Reply: Hello3
+^CTraceback (most recent call last):
+  File "/workspaces/distributed_system/server.py", line 35, in <module>
+    conn, addr = server.accept()
+                 ^^^^^^^^^^^^^^^
+  File "/usr/local/python/3.12.1/lib/python3.12/socket.py", line 295, in accept
+    fd, addr = self._accept()
+               ^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+@ruturajwarkad ➜ /workspaces/distributed_system (main) $ 
+
+
+
+@ruturajwarkad ➜ /workspaces/distributed_system (main) $ python3 client.py
+Enter Message: Hi1 
+Server says: Hello1
+@ruturajwarkad ➜ /workspaces/distributed_system (main) $ 
+
+
+
+@ruturajwarkad ➜ /workspaces/distributed_system (main) $ python3 client.py
+Enter Message: Hi2
+Server says: Hello2
+@ruturajwarkad ➜ /workspaces/distributed_system (main) $ 
+
+
+
+@ruturajwarkad ➜ /workspaces/distributed_system (main) $ python3 client.py
+Enter Message: Hi3
+Server says: Hello3
+@ruturajwarkad ➜ /workspaces/distributed_system (main) $ 
